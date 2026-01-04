@@ -8,3 +8,15 @@ npm-debug.*
 
 # macOS
 .DS_Store
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
